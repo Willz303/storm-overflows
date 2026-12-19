@@ -97,18 +97,11 @@ Pick the 4–6 charts that answer the questions best, and polish them: clear tit
 
 Use `report/report_outline.md`. Write it in Word or Google Docs, embed the figures from `figures/`, then export to PDF. 3000–3500 words (PGT) or 2000–2500 words otherwise. Include the GitHub link near the top.
 
-## Step 7: Put it on GitHub ☐
+## Step 7: Put it on GitHub ✅
 
-1. Create a new **public** repository on github.com, for example `storm-overflows-england`.
-2. In this folder, run these commands, replacing `<your-repo-url>` with your repository's address:
-   ```powershell
-   git init -b main
-   git add .
-   git commit -m "Storm overflow analysis"
-   git remote add origin <your-repo-url>
-   git push -u origin main
-   ```
-3. Check that the notebook, `data/` and `figures/` all show on GitHub. The `.zip` downloads are left out on purpose, because the extracted files are already included.
+Repository: **https://github.com/Willz303/storm-overflows** (public). Changes are committed and pushed as the project goes along. Put this link under the report title.
+
+The `.zip` downloads are left out on purpose, because the extracted files are already included.
 
 ---
 
