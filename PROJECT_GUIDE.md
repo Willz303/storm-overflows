@@ -69,17 +69,17 @@ Run `storm_overflows_analysis.ipynb` from the top. It:
 
 ---
 
-## Step 4: Exploratory visualisation ☐ (notebook section 4)
+## Step 4: Exploratory visualisation ✅ (notebook section 4)
 
 Aim to understand the data before deciding what story to tell.
 
-- [ ] Descriptive statistics table by year (mean, median, standard deviation, max). *Started in the notebook.*
-- [ ] **Histogram** of spills per overflow. Expect strong right skew, so also try a log scale.
-- [ ] **Box plot** of spills per overflow by company, on a log scale.
-- [ ] **Bar chart** of average hours per overflow by company, sorted.
-- [ ] **Pie chart** of the share of overflows in spill bands (0, 1–10, 11–60, over 60). These are ordinal categories.
-- [ ] **Scatter plot** of rainfall (% of normal) against average spills, one point per company-year.
-- [ ] Look at asset type (a nominal variable): do spills differ between treatment works and sewer network overflows?
+- [x] Descriptive statistics table by year (mean, median, standard deviation, max).
+- [x] **Histogram** of spills per overflow. Expect strong right skew, so also try a log scale.
+- [x] **Box plot** of spills per overflow by company, on a log scale.
+- [x] **Bar chart** of average hours per overflow by company, sorted.
+- [x] **Pie chart** of the share of overflows in spill bands (0, 1–10, 11–60, over 60). These are ordinal categories.
+- [x] **Scatter plot** of rainfall (% of normal) against average spills, one point per company-year.
+- [x] Look at asset type (a nominal variable): do spills differ between treatment works and sewer network overflows?
 
 ## Step 5: Explanatory visualisation ☐ (notebook section 5)
 
