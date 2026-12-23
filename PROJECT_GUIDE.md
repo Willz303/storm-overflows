@@ -81,17 +81,17 @@ Aim to understand the data before deciding what story to tell.
 - [x] **Scatter plot** of rainfall (% of normal) against average spills, one point per company-year.
 - [x] Look at asset type (a nominal variable): do spills differ between treatment works and sewer network overflows?
 
-## Step 5: Explanatory visualisation ☐ (notebook section 5)
+## Step 5: Explanatory visualisation ✅ (notebook section 5)
 
 Pick the 4–6 charts that answer the questions best, and polish them: clear titles that state the finding, labelled axes with units, readable fonts and colour-blind-safe colours.
 
-- [ ] **Q1: time series.** Average spills and hours per overflow by year, with England rainfall on the same chart or a panel beside it.
-- [ ] **Q2: heatmap.** Company × year, coloured by average hours, showing whether rankings stay stable.
-- [ ] **Q3: scatter with trend line and correlation (r).** Say "associated with", not "caused by".
-- [ ] **Q4: cumulative share curve** (Lorenz-style) of spill hours, and overlap between the top 10% of sites in 2024 and 2025.
-- [ ] **Advanced: map** of overflow locations, coloured by spill hours.
-- [ ] Save every figure to `figures/` as a numbered PNG (`fig01_...png`).
-- [ ] For each chart, write one line on why it suits human perception (for example: position on a common scale is read most accurately; avoid 3D and pie charts with many slices).
+- [x] **Q1: time series.** Average spills and hours per overflow by year, with England rainfall on the same chart or a panel beside it.
+- [x] **Q2: heatmap.** Company × year, coloured by average hours, showing whether rankings stay stable.
+- [x] **Q3: scatter with trend line and correlation (r).** Say "associated with", not "caused by".
+- [x] **Q4: cumulative share curve** (Lorenz-style) of spill hours, and overlap between the top 10% of sites in 2024 and 2025.
+- [x] **Advanced: map** of overflow locations, coloured by spill hours.
+- [x] Save every figure to `figures/` as a numbered PNG (`fig01_...png`).
+- [x] For each chart, write one line on why it suits human perception (for example: position on a common scale is read most accurately; avoid 3D and pie charts with many slices).
 
 ## Step 6: Write the report ☐
 

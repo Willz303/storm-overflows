@@ -26,12 +26,16 @@ Put the GitHub repository link under the title. Number every figure, give it a c
 
 ## Figure checklist
 
-- [ ] Fig 1: Spills per overflow, histogram
-- [ ] Fig 2: Spills by company, box plot
-- [ ] Fig 3: Average hours by company, bar chart
-- [ ] Fig 4: Spill bands, pie chart
-- [ ] Fig 5: Rainfall against spills, scatter plot
-- [ ] Fig 6: National trend 2020–2025 with rainfall, time series
-- [ ] Fig 7: Company × year, heatmap
-- [ ] Fig 8: Concentration of spill hours, cumulative curve
-- [ ] Fig 9: Map of overflows
+All saved in `figures/`. Eleven is a lot for one report, so choose the ones that support your argument (Figures 7–11 answer the questions; the brief also asks for a histogram, box, bar, pie and scatter).
+
+- [x] Fig 1: Spills per overflow, histogram
+- [x] Fig 2: Spills by company, box plot
+- [x] Fig 3: Average hours by company, bar chart
+- [x] Fig 4: Spill bands, pie chart
+- [x] Fig 5: Rainfall against spills, scatter plot
+- [x] Fig 6: Spills by type of overflow, bar chart
+- [x] Fig 7: National trend with rainfall, time series (Q1)
+- [x] Fig 8: Company by year, heatmap (Q2)
+- [x] Fig 9: Rainfall trend with 2022 and 2025 highlighted, scatter plot (Q3)
+- [x] Fig 10: Concentration of spill hours, cumulative curve (Q4)
+- [x] Fig 11: Map of overflows
